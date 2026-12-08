@@ -7,7 +7,105 @@
       <generator>Zola</generator>
       <language>en</language>
       <atom:link href="https://blog.incusgrid.com/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+      <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>A clearer forecast, a richer chart and rain by month</title>
+          <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://blog.incusgrid.com/blog/clearer-forecast-richer-chart-rain-by-month/</link>
+          <guid>https://blog.incusgrid.com/blog/clearer-forecast-richer-chart-rain-by-month/</guid>
+          <description xml:base="https://blog.incusgrid.com/blog/clearer-forecast-richer-chart-rain-by-month/">&lt;p&gt;&lt;a href=&quot;https:&#x2F;&#x2F;blog.incusgrid.com&#x2F;blog&#x2F;six-models-fog-and-waves&#x2F;&quot;&gt;Two weeks ago&lt;&#x2F;a&gt; we put six forecast models on the map. Now they meet in one chart: tap any point at sea, and every model draws its line beside the others.&lt;&#x2F;p&gt;
+&lt;p&gt;The chart now takes its depths and seamarks from official sources, from Nova Scotia to Brittany and Tasmania, and the wind of past years finally reaches the shore. The planner learned to keep going when a passage gets rougher than you would like, and to show you where. And when you plan the months ahead, the map now tells you how often it rains wherever you are thinking of sailing.&lt;&#x2F;p&gt;
+&lt;p&gt;Here is everything that is new.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;compare-the-models-at-a-point&quot;&gt;Compare the models at a point&lt;&#x2F;h2&gt;
+&lt;p&gt;Tap a point at sea in the forecast and open the new &lt;strong&gt;Compare&lt;&#x2F;strong&gt; tab. Every model that covers the point draws its own line over the next week: ECMWF, GFS and ICON, AIFS, ICON-EU and HRDPS. Choose wind speed, gusts or wind direction, or wave height, sea state or wave direction.&lt;&#x2F;p&gt;
+&lt;p&gt;The background shows how far the models agree: &lt;strong&gt;aligned&lt;&#x2F;strong&gt;, &lt;strong&gt;differ&lt;&#x2F;strong&gt; or &lt;strong&gt;split&lt;&#x2F;strong&gt;. When the lines run together, you can plan on the forecast. When they split, the weather is still open, so plan with more margin. Tap the chart, and the map jumps to that hour.&lt;&#x2F;p&gt;
+
+&lt;figure class=&quot;figure&quot;&gt;
+  &lt;a class=&quot;figure-link chart-frame&quot; href=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;compare-gusts.webp&quot;&gt;
+    &lt;img src=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;compare-gusts.webp&quot; alt=&quot;The Compare tab with gusts selected at a point in the North Sea off the Dutch coast: the lines of ECMWF, GFS, ICON and ICON-EU run together on Wednesday at 30 to 40 knots; on Thursday morning GFS stays at about 10 knots while the others climb back to 35, and the background turns from aligned to split&quot; width=&quot;1400&quot; height=&quot;1120&quot; loading=&quot;lazy&quot; &#x2F;&gt;
+  &lt;&#x2F;a&gt;
+  
+  &lt;figcaption&gt;Gusts in the North Sea off the Dutch coast: aligned on Wednesday, split on Thursday morning, when GFS keeps the lull for hours longer than the others.&lt;&#x2F;figcaption&gt;
+  
+&lt;&#x2F;figure&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;app.incusgrid.com&#x2F;spot&#x2F;47.5000,-3.5000?view=forecast&amp;amp;layer=wind&quot;&gt;Compare the models off Brittany →&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;routes-over-your-limits-go-on-to-the-destination&quot;&gt;Routes over your limits go on to the destination&lt;&#x2F;h2&gt;
+&lt;p&gt;Until now, when the wind, the gusts or the sea state went over your personal limits, the planned route simply stopped there. Now the passage planner plans it to the destination all the same and shows you where it gets too much. Every stretch over your limits is red on the map, labelled with the limit, the highest value and when, for example &quot;Gusts 46 kn · Mon 14:00–19:00&quot;.&lt;&#x2F;p&gt;
+&lt;p&gt;The route still goes round areas over your limits wherever it can. The panel tells you which limit is exceeded, takes you to it with &lt;strong&gt;Change limit&lt;&#x2F;strong&gt;, and offers the earliest departure that stays within your limits. In &lt;strong&gt;Compare departures&lt;&#x2F;strong&gt;, the ones over your limits are marked and never suggested as the best.&lt;&#x2F;p&gt;
+
+&lt;figure class=&quot;figure&quot;&gt;
+  &lt;a class=&quot;figure-link chart-frame&quot; href=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;over-limits.webp&quot;&gt;
+    &lt;img src=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;over-limits.webp&quot; alt=&quot;The passage planner for Plymouth to Cherbourg: the panel says the limit is exceeded from Thursday 04:28 with up to 24 knots of wind against a limit of 22 knots; on the map the route crosses the Channel and three stretches near Cherbourg are drawn in red, labelled Gusts 35 kn Thu 03:00–04:28, Wind 24 kn Thu 04:28–07:38 and Gusts 33 kn Thu 07:38–08:37&quot; width=&quot;1800&quot; height=&quot;444&quot; loading=&quot;lazy&quot; &#x2F;&gt;
+  &lt;&#x2F;a&gt;
+  
+  &lt;figcaption&gt;Plymouth to Cherbourg with a personal limit of 22 knots of wind: the route still goes all the way, and the last hours before Cherbourg are red, with gusts up to 35 knots and wind up to 24.&lt;&#x2F;figcaption&gt;
+  
+&lt;&#x2F;figure&gt;
+&lt;h2 id=&quot;depths-and-seamarks-from-official-sources&quot;&gt;Depths and seamarks from official sources&lt;&#x2F;h2&gt;
+&lt;p&gt;The nautical chart in IncusGrid has grown a lot in these two weeks.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;Depths.&lt;&#x2F;strong&gt; Detailed depths from the national hydrographic offices now cover:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Canada&lt;&#x2F;strong&gt; (Canadian Hydrographic Service), from British Columbia and the Gulf Islands to the Bay of Fundy, Nova Scotia, the St. Lawrence, Newfoundland and the Arctic, with drying flats.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;The US&lt;&#x2F;strong&gt; (NOAA): the East, Gulf and West Coasts, Puerto Rico, the US Virgin Islands and Southeast Alaska.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Europe and Australia&lt;&#x2F;strong&gt;: Ireland, the United Kingdom, the Netherlands and the Dutch Caribbean, Germany, France and its overseas coasts, Catalonia, Portugal, Norway and Australia.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;All of them come with 2 and 5 m lines. Under &lt;strong&gt;Depth data&lt;&#x2F;strong&gt;, the chart picks the best source for the area in view, and you can switch between the surveys, our own satellite depths, Copernicus satellite depths and EMODnet &#x2F; GEBCO to compare them. Mind the datum: NOAA&#x27;s depths are below mean lower low water, and at spring low water there can be less water than shown.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;Seamarks.&lt;&#x2F;strong&gt; The &lt;strong&gt;Seamarks&lt;&#x2F;strong&gt; layer now draws directly from the official data of the US (NOAA), France (SHOM), Germany (BSH), the Netherlands (Rijkswaterstaat), Norway (Kystverket), Finland (Väylävirasto) and Canada (Canadian Coast Guard), with OpenStreetMap everywhere else. Zoom in, and the chart now draws &lt;strong&gt;coloured light sectors&lt;&#x2F;strong&gt;, wrecks, rocks and underwater obstructions. Tap a mark or a hazard to see its light characteristic, range, RACON, fog signal, least depth and where the data comes from.&lt;&#x2F;p&gt;
+
+&lt;figure class=&quot;figure&quot;&gt;
+  &lt;a class=&quot;figure-link chart-frame&quot; href=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;chart-sectors.webp&quot;&gt;
+    &lt;img src=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;chart-sectors.webp&quot; alt=&quot;The nautical chart at the entrance to Lorient, between Larmor-Plage and Port-Louis: depths in shades of blue, red and green buoys and beacons with their light characteristics, and the sectors of the lights drawn as red, green and yellow arcs across the channel&quot; width=&quot;1600&quot; height=&quot;1000&quot; loading=&quot;lazy&quot; &#x2F;&gt;
+  &lt;&#x2F;a&gt;
+  
+  &lt;figcaption&gt;The entrance to Lorient at Port-Louis with SHOM&amp;#x27;s seamarks: buoys and beacons in their colours, and the sectors of the lights as coloured arcs across the channel.&lt;&#x2F;figcaption&gt;
+  
+&lt;&#x2F;figure&gt;
+&lt;p&gt;The chart is for planning: it is not an official chart and not for navigation.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;app.incusgrid.com&#x2F;spot&#x2F;47.5600,-2.9000?layer=plain&amp;amp;show=chart&quot;&gt;See the chart in the Gulf of Morbihan →&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;rain-by-month&quot;&gt;Rain by month&lt;&#x2F;h2&gt;
+&lt;p&gt;The &lt;strong&gt;Rain&lt;&#x2F;strong&gt; layer used to show only the forecast. Now it also looks back, for seasonal planning. For every month and the whole year it shows:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Rain days&lt;&#x2F;strong&gt;: how often it rains, as the share of days with at least 1 mm.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Rainfall&lt;&#x2F;strong&gt;: how much, in mm per month, or per year for the whole year.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Heavy rain days&lt;&#x2F;strong&gt;: how often it really pours, days with at least 10 mm.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;p&gt;Pick the value in the Rain filter and tap the map to see every month at one point, with rain days as &quot;about 9 of 31 days in August&quot;. Wondering whether the Azores in May or Brittany in September will mean oilskins every day? Now you can look it up before you book the charter.&lt;&#x2F;p&gt;
+&lt;p&gt;The figures are averages of ECMWF&#x27;s IFS weather model over 2017–2025, at sea and on land. A weather model shows light rain on more days than a rain gauge, so we checked it against weather stations around the world and set the rain days to match how often they measure 1 mm and 10 mm. Short, local thunderstorm downpours are still under-represented in a 9 km model, so read the values as a guide to the season, not as a record.&lt;&#x2F;p&gt;
+
+&lt;figure class=&quot;figure&quot;&gt;
+  &lt;a class=&quot;figure-link chart-frame&quot; href=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;rain-days.webp&quot;&gt;
+    &lt;img src=&quot;&amp;#x2F;images&amp;#x2F;week-1211&amp;#x2F;rain-days.webp&quot; alt=&quot;The Rain layer with rain days for the whole year over Europe and the Mediterranean: pale over Spain, North Africa and the southern Mediterranean, deeper blue over the Atlantic, Ireland, Britain and along the Alps&quot; width=&quot;1600&quot; height=&quot;1000&quot; loading=&quot;lazy&quot; &#x2F;&gt;
+  &lt;&#x2F;a&gt;
+  
+  &lt;figcaption&gt;Rain days over the year: dry in Spain and the south of the Mediterranean, wet over Ireland, Britain and along the Alps.&lt;&#x2F;figcaption&gt;
+  
+&lt;&#x2F;figure&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;app.incusgrid.com&#x2F;spot&#x2F;43.0000,5.3000?layer=rain&quot;&gt;See rain days on the map →&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;wind-and-waves-of-past-years-right-up-to-the-coast&quot;&gt;Wind and waves of past years, right up to the coast&lt;&#x2F;h2&gt;
+&lt;p&gt;The &lt;strong&gt;Wind&lt;&#x2F;strong&gt; layer of seasonal planning used to be too weak close to the coast, because the weather model counts the water just off the land as land. Now the wind of the sea reaches right up to the shore. The route cards, their weather windows and the shelter of anchorages work with this wind too, so routes close inshore now show more wind, fewer calms and slightly fewer good days. The &lt;strong&gt;Waves&lt;&#x2F;strong&gt; layer of past years fades out softly where the wave models end near the coast, and both layers now blend smoothly instead of forming squares when you zoom in. Nothing changes in the forecast.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;more-sailing-routes-and-easier-to-find&quot;&gt;More Sailing Routes, and easier to find&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Find a route by name.&lt;&#x2F;strong&gt; With the Sailing Routes layer on, the search field finds routes too. Type a place, an island or a country, or two places such as &quot;Mahon to Palma&quot;, and pick one to open it with its card. If no boats sailed between two places, or only the other way round, the search says so.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;From, to and length at a glance.&lt;&#x2F;strong&gt; Point at a route on the map, and a small label shows where it starts and ends, about how long it is and whether boats sail it both ways.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Many more routes in North America and Australia.&lt;&#x2F;strong&gt; Thousands of new routes and stays along the coasts of the US and Canada, on the Great Lakes, in Florida, the Gulf of Mexico and Hawaii, and all around Australia, from the Central Coast to Lord Howe Island and Tasmania. Routes between the Mediterranean and Asia now go through the Suez Canal.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Weather windows that fit the passage.&lt;&#x2F;strong&gt; A route&#x27;s good days per month now depend on how long it is. Day hops count morning departures, overnight passages early morning to late evening, and longer passages any hour. Passages of up to three days are checked all the way. Ocean crossings now show fewer good days, but ones you can rely on.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;and-a-few-smaller-things&quot;&gt;And a few smaller things&lt;&#x2F;h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Help, revised and searchable.&lt;&#x2F;strong&gt; The help has been rewritten from start to finish and describes the app as it is today. Search it from the top, or tap the small &lt;strong&gt;?&lt;&#x2F;strong&gt; on any card, panel or filter to open it at the right spot.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;No more lines across islets.&lt;&#x2F;strong&gt; On long passages, the planner checks the route against the detailed coastline and calculates it again where a line would cut across an islet or a rock, as on the way from the Stockholm skerries to Helsinki.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Avoided areas leave the canal open.&lt;&#x2F;strong&gt; An avoided area drawn next to a canal or a narrow channel now closes only the part it covers. A small area north of St. Peter&#x27;s Canal in Nova Scotia no longer sends you 175 nm round Cape Breton instead of 32 nm through the canal.&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;strong&gt;Ketch or yawl?&lt;&#x2F;strong&gt; When an AI estimates your boat&#x27;s polar, you can now tell it the rig: sloop, cutter, ketch or yawl. For a ketch or yawl, enter the mizzen area too, so the second mast counts.&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;try-it&quot;&gt;Try it&lt;&#x2F;h2&gt;
+&lt;p&gt;Everything above is in the web app now. The apps for &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id=com.incusgrid.app&quot;&gt;Android&lt;&#x2F;a&gt; and &lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;apps.apple.com&#x2F;app&#x2F;incusgrid&#x2F;id6823732960&quot;&gt;iPhone and iPad&lt;&#x2F;a&gt; get it with their next updates.&lt;&#x2F;p&gt;
+&lt;p&gt;As always: IncusGrid is made for planning, not for navigation. Forecasts, routes, depths and the chart behind them are models and data, and both can be wrong. Look at the sky, read the official forecasts and charts, and trust your own judgement. On board, the decision is always yours.&lt;&#x2F;p&gt;
+&lt;p&gt;Pick a passage for next week, open &lt;strong&gt;Compare&lt;&#x2F;strong&gt; at its start and see whether the models agree. And tell us how it went. We read every message, and a lot of what you write finds its way into the app.&lt;&#x2F;p&gt;
+&lt;p&gt;Plan the season. Sail the day. ⛵️&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https:&#x2F;&#x2F;app.incusgrid.com&#x2F;spot&#x2F;43.0000,5.3000?view=forecast&amp;amp;layer=wind&quot;&gt;Open the map →&lt;&#x2F;a&gt;&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>Six models, fog on the map and a weather router that feels the waves</title>
           <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
